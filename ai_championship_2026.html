@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#070b18">
+<title>AI Championship 2026 | نبرد کدنویسی</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
+:root{--bg:#070b18;--panel:#10172b;--muted:#aab4ce;--gold:#ffc52e;--blue:#28a7ff;--purple:#a855f7;--line:#263454}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#172b58 0,transparent 55%),var(--bg);color:#f7f8ff;font-family:'Vazirmatn',Tahoma,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#080d1deF;border-bottom:1px solid #263454;backdrop-filter:blur(14px)}
+.nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:900;letter-spacing:.5px;color:var(--gold);font-size:20px;direction:ltr}.brand span{font-size:27px;margin-right:8px}
+nav{display:flex;gap:25px;color:#d9e2f8;font-size:14px}nav a:hover{color:var(--gold)}.menu{display:none;background:none;border:1px solid var(--line);color:white;padding:8px 12px;border-radius:10px}
+.hero{padding:75px 0 55px;overflow:hidden;position:relative}.hero:before,.hero:after{content:"";position:absolute;width:360px;height:360px;border-radius:50%;filter:blur(100px);opacity:.2;z-index:-1}.hero:before{background:#087dff;top:0;left:-100px}.hero:after{background:#8c2cff;right:-120px;bottom:0}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:45px}.eyebrow{color:var(--gold);font-weight:800;letter-spacing:1px}.hero h1{font-size:clamp(35px,5vw,62px);line-height:1.3;margin:15px 0}.hero h1 span{color:var(--gold)}.lead{color:#c3cce0;line-height:2;font-size:17px;max-width:620px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:27px}.btn{border:0;border-radius:12px;padding:13px 22px;font:700 15px inherit;cursor:pointer;transition:.2s}.primary{background:linear-gradient(135deg,#ffd34f,#ff9f1c);color:#1b1720;box-shadow:0 8px 30px #ffb32135}.secondary{background:#131e38;color:#eaf1ff;border:1px solid #35486f}.btn:hover{transform:translateY(-3px);filter:brightness(1.08)}
+.trophy{min-height:320px;border:1px solid #52618a;border-radius:28px;background:linear-gradient(145deg,#172b53,#11152d 60%,#29134a);display:grid;place-items:center;position:relative;box-shadow:0 25px 80px #0008,inset 0 0 55px #4e8dff20}.cup{font-size:130px;filter:drop-shadow(0 10px 24px #ffbd38aa);animation:float 3s ease-in-out infinite}.trophy h2{color:var(--gold);margin:-12px 0 0;font-size:23px}.trophy p{color:#c9d4f0;margin:0 0 30px}@keyframes float{50%{transform:translateY(-13px)}}
+.section{padding:48px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:22px}.section h2{font-size:27px;margin:0}.section-head p{margin:6px 0 0;color:var(--muted)}.tag{color:var(--gold);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,#121c34,#0c1224);border:1px solid var(--line);border-radius:18px;padding:20px;transition:.2s}.card:hover{transform:translateY(-4px);border-color:#6179b4}.ai-top{display:flex;align-items:center;gap:13px}.logo{width:48px;height:48px;border-radius:14px;background:#1d2c4b;display:grid;place-items:center;font-size:25px}.card h3{margin:0;font-size:18px}.card small{color:var(--muted)}.card p{color:#b9c5df;line-height:1.8;font-size:14px;min-height:48px}.score{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #263454;padding-top:13px;color:#d9e2f8;font-size:13px}.score strong{font-size:20px;color:var(--gold)}
+.board{background:#0d1428;border:1px solid var(--line);border-radius:18px;overflow:hidden}.board-head,.row{display:grid;grid-template-columns:70px 1.5fr 1fr 1fr;align-items:center;padding:14px 20px;gap:10px}.board-head{background:#172440;color:#aebcda;font-size:13px}.row{border-top:1px solid #202d49}.row:first-of-type{border:0}.rank{color:var(--gold);font-weight:900}.empty{color:var(--muted);font-size:14px;padding:20px;text-align:center}
+.criteria{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.criterion{padding:20px;border-radius:16px;background:#101a31;border:1px solid var(--line)}.criterion b{display:block;color:var(--gold);font-size:22px;margin-bottom:5px}.criterion span{color:#c2cce2;font-size:14px}
+.rules{line-height:2;color:#c5cee3}.rules li{padding:4px 0}.callout{margin-top:22px;padding:22px;border:1px solid #745b2a;background:#201b13;border-radius:16px;color:#f5d98b}
+footer{border-top:1px solid var(--line);padding:25px 0;color:#9eabc7;text-align:center;font-size:13px}.footer-brand{color:var(--gold);font-weight:900}
+@media(max-width:800px){.hero-grid{grid-template-columns:1fr}.trophy{min-height:250px}.grid{grid-template-columns:repeat(2,1fr)}nav{display:none;position:absolute;top:74px;right:4%;left:4%;padding:18px;background:#10182d;border:1px solid var(--line);border-radius:14px;flex-direction:column}.nav.open nav{display:flex}.menu{display:block}.hero{padding-top:48px}}
+@media(max-width:560px){.grid,.criteria{grid-template-columns:1fr}.board-head,.row{grid-template-columns:42px 1.3fr .8fr .7fr;padding:12px 10px;font-size:12px}.section-head{align-items:start;flex-direction:column}.hero h1{font-size:38px}.trophy{min-height:220px}.cup{font-size:100px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav" id="nav">
+<a class="brand" href="#home"><span>🏆</span> AI CHAMPIONSHIP</a>
+<nav><a href="#home">خانه</a><a href="#contestants">شرکت‌کننده‌ها</a><a href="#results">جدول نتایج</a><a href="#criteria">معیار داوری</a><a href="#rules">قوانین</a></nav>
+<button class="menu" id="menu" aria-label="باز کردن منو">☰</button>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="eyebrow">مسابقات بزرگ هوش مصنوعی · ۲۰۲۶</div><h1>نبرد غول‌ها در <span>دنیای کدنویسی!</span></h1><p class="lead">کدام هوش مصنوعی می‌تواند بهترین وب‌سایت را طراحی کند؟ شش رقیب، یک چالش یکسان و داوری منصفانه. اینجا کیفیت کد، خلاقیت و تجربه کاربری حرف آخر را می‌زنند.</p><div class="actions"><a class="btn primary" href="#contestants">مشاهده رقبا ←</a><a class="btn secondary" href="#rules">قوانین مسابقه</a></div></div>
+<div class="trophy"><div class="cup">🏆</div><h2>CODING CHAMPIONSHIP</h2><p>THE ULTIMATE AI BATTLE</p></div>
+</div></section>
+<section class="section" id="contestants"><div class="wrap"><div class="section-head"><div><h2>⚡ شرکت‌کننده‌های مسابقه</h2><p>همه با شرایط یکسان وارد رقابت می‌شوند.</p></div><span class="tag">۶ رقیب · ۱ برنده</span></div>
+<div class="grid">
+<article class="card"><div class="ai-top"><div class="logo">◎</div><div><h3>ChatGPT</h3><small>OpenAI · GPT-6</small></div></div><p>رقیب همه‌فن‌حریف برای طراحی، برنامه‌نویسی و حل مسئله.</p><div class="score"><span>امتیاز فعلی</span><strong>—</strong></div></article>
+<article class="card"><div class="ai-top"><div class="logo">🌈</div><div><h3>Gemini</h3><small>Google</small></div></div><p>هوش مصنوعی گوگل؛ آماده برای یک رقابت جدی.</p><div class="score"><span>امتیاز فعلی</span><strong>—</strong></div></article>
+<article class="card"><div class="ai-top"><div class="logo">✳</div><div><h3>Claude</h3><small>Anthropic</small></div></div><p>تمرکز بر نوشتن کد تمیز، تحلیل و تجربه کاربری.</p><div class="score"><span>امتیاز فعلی</span><strong>—</strong></div></article>
+<article class="card"><div class="ai-top"><div class="logo">🐳</div><div><h3>DeepSeek</h3><small>DeepSeek</small></div></div><p>رقیب قدرتمند در استدلال و چالش‌های برنامه‌نویسی.</p><div class="score"><span>امتیاز فعلی</span><strong>—</strong></div></article>
+<article class="card"><div class="ai-top"><div class="logo">𝕏</div><div><h3>Grok</h3><small>xAI</small></div></div><p>با سبک متفاوت خودش وارد میدان ساخت وب‌سایت می‌شود.</p><div class="score"><span>امتیاز فعلی</span><strong>—</strong></div></article>
+<article class="card"><div class="ai-top"><div class="logo">◈</div><div><h3>Copilot</h3><small>Microsoft</small></div></div><p>دستیار کدنویسی مایکروسافت؛ آماده برای رقابت.</p><div class="score"><span>امتیاز فعلی</span><strong>—</strong></div></article>
+</div></div></section>
+<section class="section" id="results"><div class="wrap"><div class="section-head"><div><h2>🏅 جدول امتیازات</h2><p>امتیازها تا زمان داوری نهایی ثبت نشده‌اند.</p></div><span class="tag">نتایج رسمی</span></div>
+<div class="board"><div class="board-head"><span>رتبه</span><span>شرکت‌کننده</span><span>امتیاز</span><span>وضعیت</span></div><div class="empty">هنوز امتیازی ثبت نشده است؛ بعد از بررسی پروژه‌ها، جدول را به‌روزرسانی کن.</div></div></div></section>
+<section class="section" id="criteria"><div class="wrap"><div class="section-head"><div><h2>🎯 معیارهای داوری</h2><p>جمع امتیازها: ۱۰۰</p></div></div><div class="criteria">
+<div class="criterion"><b>۳۰ امتیاز</b><span>طراحی ظاهری، زیبایی و خلاقیت</span></div><div class="criterion"><b>۲۵ امتیاز</b><span>عملکرد، تعامل‌ها و بدون‌اشکال بودن</span></div><div class="criterion"><b>۲۰ امتیاز</b><span>کیفیت و خوانایی کد</span></div><div class="criterion"><b>۱۵ امتیاز</b><span>ریسپانسیو بودن در موبایل و دسکتاپ</span></div><div class="criterion"><b>۱۰ امتیاز</b><span>سرعت بارگذاری و دسترس‌پذیری</span></div><div class="criterion"><b>۱۰۰ امتیاز</b><span>حداکثر امتیاز قابل دریافت</span></div>
+</div></div></section>
+<section class="section" id="rules"><div class="wrap"><div class="section-head"><div><h2>📜 قوانین مسابقه</h2><p>برای اینکه رقابت واقعاً عادلانه باشد.</p></div></div><div class="card"><ol class="rules"><li>تمام AIها باید دقیقاً یک توضیح و درخواست یکسان دریافت کنند.</li><li>موضوع مسابقه و امکانات موردنیاز برای همه یکسان است.</li><li>فناوری‌های مجاز: HTML، CSS و JavaScript.</li><li>هر پروژه باید در مرورگر اجرا و از نظر موبایل و دسکتاپ بررسی شود.</li><li>امتیازدهی بر اساس معیارهای بالا انجام می‌شود؛ نه اسم و شهرت سازنده.</li><li>نتایج تا پایان بررسی همه شرکت‌کننده‌ها قطعی نیست.</li></ol></div><div class="callout">💡 <b>چالش پیشنهادی:</b> از همه بخواه یک وب‌سایت مسابقات هوش مصنوعی با طراحی حرفه‌ای، جدول امتیازات و تعامل‌های واقعی بسازند.</div></div></section>
+</main>
+<footer><div class="wrap"><span class="footer-brand">🏆 AI CHAMPIONSHIP 2026</span> — The Ultimate Coding Battle!<br>ساخته‌شده برای یک رقابت منصفانه میان هوش‌های مصنوعی.</div></footer>
+<script>
+const nav=document.getElementById('nav');
+document.getElementById('menu').addEventListener('click',()=>nav.classList.toggle('open'));
+document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+</script>
+</body>
+</html>
